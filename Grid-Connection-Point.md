@@ -1,0 +1,1 @@
+A Grid Connection Point is a spatial location where a **Fixed Point** electricity consumer or producer is connected to the electricity grid. Note that an electricity consumer or producer is a structure that exists in the **Built Environment**. 

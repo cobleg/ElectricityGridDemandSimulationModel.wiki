@@ -14,6 +14,11 @@ Where:
 The parameters <img src="https://render.githubusercontent.com/render/math?math=\alpha, \beta, \gamma, \delta, \epsilon"> are technical coefficients that scale the quantity relationship of each productive input and the quantity of output
 
 # Defining production in space
-Given the defined coordinates inherited from the Built Environment, we can define location ***i***. We can add this as a subscript to the above production function:
+Given the defined coordinates inherited from the Built Environment, we can define location ***i*** where the production occurs. We can add this as a subscript to the above production function:
 
-<img src="https://render.githubusercontent.com/render/math?math=Q_i=AK_i^\alpha L_i^\beta E_i^\gamma M_i^\delta S_i^\epsilon">
+<img src="https://render.githubusercontent.com/render/math?math=Q_i=A_i K_i^\alpha L_i^\beta E_i^\gamma M_i^\delta S_i^\epsilon">
+
+# Defining production in time
+Similarly, we can define a time subscript ***t*** for when the production occurs:
+<img src="https://render.githubusercontent.com/render/math?math=Q_it=A_it K_it^\alpha L_it^\beta E_it^\gamma M_it^\delta S_it^\epsilon">
+

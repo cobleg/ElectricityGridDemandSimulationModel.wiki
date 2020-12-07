@@ -10,4 +10,4 @@ All electricity grid connections must be contained within the grid squares. The 
 
 The resulting latitude and longitude of each **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** is derived from the defined grid square vertices.
 
-Definition: A **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** represents the spatial point where the electricity grid is connected to a specific Fixed Point Connection. 
+Definition: A **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** represents the spatial point where the electricity grid is connected to a specific **[Fixed Point Connection](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)**. 

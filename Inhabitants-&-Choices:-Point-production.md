@@ -1,4 +1,4 @@
-Each **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** defined by the Built Environment has a derived demand for electrical power. The level of demand is defined by a production function such as this:
+Each **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** defined by the [Built Environment](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Basic-architecture) has a derived demand for electrical power. The level of demand is defined by a production function such as this:
 
 <img src="https://render.githubusercontent.com/render/math?math=Q=AK^\alpha L^\beta E^\gamma M^\delta S^\eta">
 
@@ -24,4 +24,4 @@ Similarly, we can define a time subscript ***t*** for when the production occurs
 
 # More information
 There is way more to say about production functions, but it has all been said before. Here are a few references for those seeking further information:
-[Production function, From Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Production_function)
+[Production function, from Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Production_function)

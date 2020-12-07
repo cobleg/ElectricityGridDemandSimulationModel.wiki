@@ -24,4 +24,4 @@ Similarly, we can define a time subscript ***t*** for when the production occurs
 
 # More information
 There is way more to say about production functions, but it has all been said before. Here are a few references for those seeking further information:
-Production function, From Wikipedia, the free encyclopediahttps://en.wikipedia.org/wiki/Production_function
+[Production function, From Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Production_function)

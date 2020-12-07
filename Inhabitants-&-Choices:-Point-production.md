@@ -1,6 +1,6 @@
 Each **Grid Connection Point** defined by the Built Environment has a derived demand for electrical power. The level of demand is defined by a production function such as this:
 
-<img src="https://render.githubusercontent.com/render/math?math=Q=AK^\alpha L^\beta E^\gamma M^\delta S^\epsilon">
+<img src="https://render.githubusercontent.com/render/math?math=Q=AK^\alpha L^\beta E^\gamma M^\delta S^\eta">
 
 Where:
 - Q is the quantity of output being produced
@@ -11,16 +11,16 @@ Where:
 - M is the quantity of materials consumed in the production of Q
 - S is the quantity of services consumed in the production of Q
 
-The parameters <img src="https://render.githubusercontent.com/render/math?math=\alpha, \beta, \gamma, \delta, \epsilon"> are technical coefficients that scale the quantity relationship of each productive input and the quantity of output
+The parameters <img src="https://render.githubusercontent.com/render/math?math=\alpha, \beta, \gamma, \delta, \eta"> are technical coefficients that scale the quantity relationship of each productive input and the quantity of output
 
 # Defining production in space
 Given the defined coordinates inherited from the Built Environment, we can define location ***i*** where the production occurs. We can add this as a subscript to the above production function:
 
-<img src="https://render.githubusercontent.com/render/math?math=Q_i=A_i K_i^\alpha L_i^\beta E_i^\gamma M_i^\delta S_i^\epsilon">
+<img src="https://render.githubusercontent.com/render/math?math=Q_i=A_i K_i^\alpha L_i^\beta E_i^\gamma M_i^\delta S_i^\eta">
 
 # Defining production in time
 Similarly, we can define a time subscript ***t*** for when the production occurs:
-<img src="https://render.githubusercontent.com/render/math?math=Q_{it}=A_{it} K_{it}^\alpha L_{it}^\beta E_{it}^\gamma M_{it}^\delta S_{it}^\epsilon">
+<img src="https://render.githubusercontent.com/render/math?math=Q_{it}=A_{it} K_{it}^\alpha L_{it}^\beta E_{it}^\gamma M_{it}^\delta S_{it}^\eta">
 
 # More information
 There is way more to say about production functions, but it has all been said before. Here are a few references for those seeking further information:

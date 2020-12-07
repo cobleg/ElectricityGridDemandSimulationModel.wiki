@@ -6,8 +6,8 @@ The Built Environment requires an explicit spatial dimension. This consists of a
 
 With the grid defined, it is necessary to define the size of each grid square. They are identical in size and can be considered to be an absolute unit size of 1. However, a scale can be applied to convert this into a real coordinate set. The scale parameter should correspond to a recognised spatial coordinate system.
 
-All electricity grid connections must be contained within the grid squares. The number of connection points contained within a grid square can vary across the grid. In addition, the spacing between the **Grid Connection Point**s can be variable.
+All electricity grid connections must be contained within the grid squares. The number of connection points contained within a grid square can vary across the grid. In addition, the spacing between the **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)**s can be variable.
 
-The resulting latitude and longitude of each **Grid Connection Point** is derived from the defined grid square vertices.
+The resulting latitude and longitude of each **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** is derived from the defined grid square vertices.
 
-Definition: A **Grid Connection Point** represents the spatial point where the electricity grid is connected to a specific Fixed Point Connection. 
+Definition: A **[Grid Connection Point](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Grid-Connection-Point)** represents the spatial point where the electricity grid is connected to a specific Fixed Point Connection. 

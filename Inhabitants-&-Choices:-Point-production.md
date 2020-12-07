@@ -22,3 +22,6 @@ Given the defined coordinates inherited from the Built Environment, we can defin
 Similarly, we can define a time subscript ***t*** for when the production occurs:
 <img src="https://render.githubusercontent.com/render/math?math=Q_{it}=A_{it} K_{it}^\alpha L_{it}^\beta E_{it}^\gamma M_{it}^\delta S_{it}^\epsilon">
 
+# More information
+There is way more to say about production functions, but it has all been said before. Here are a few references for those seeking further information:
+Production function, From Wikipedia, the free encyclopediahttps://en.wikipedia.org/wiki/Production_function

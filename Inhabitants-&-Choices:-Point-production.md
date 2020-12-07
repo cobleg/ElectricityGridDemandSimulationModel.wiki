@@ -20,5 +20,5 @@ Given the defined coordinates inherited from the Built Environment, we can defin
 
 # Defining production in time
 Similarly, we can define a time subscript ***t*** for when the production occurs:
-<img src="https://render.githubusercontent.com/render/math?math=Q_it=A_it K_it^\alpha L_it^\beta E_it^\gamma M_it^\delta S_it^\epsilon">
+<img src="https://render.githubusercontent.com/render/math?math=Q_{it}=A_{it} K_{it}^\alpha L_{it}^\beta E_{it}^\gamma M_{it}^\delta S_{it}^\epsilon">
 

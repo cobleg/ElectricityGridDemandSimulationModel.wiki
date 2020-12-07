@@ -1,4 +1,4 @@
-This relates to the Built Environment module.
+This relates to the **[Built Environment](https://github.com/cobleg/ElectricityGridDemandSimulationModel/wiki/Basic-architecture)** module.
 
 The Built Environment requires an explicit spatial dimension. This consists of a grid of squares with the vertical lines in the grid representing longitude and the horizontal lines representing latitude. The vertices of each grid square are located using latitude and longitude coordinates. The reference information is stored in a table consisting of the following:
 - Columns (fields): Grid Number; Latitude; Longitude.

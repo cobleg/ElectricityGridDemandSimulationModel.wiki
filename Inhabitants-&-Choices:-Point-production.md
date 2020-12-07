@@ -1,4 +1,4 @@
-Each **Connection Point** defined by the Built Environment has a derived demand for electrical power. The level of demand is defined by a production function such as this:
+Each **Grid Connection Point** defined by the Built Environment has a derived demand for electrical power. The level of demand is defined by a production function such as this:
 
 <img src="https://render.githubusercontent.com/render/math?math=Q=AK^\alpha L^\beta E^\gamma M^\delta S^\epsilon">
 

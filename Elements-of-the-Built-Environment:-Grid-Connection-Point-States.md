@@ -5,3 +5,7 @@ All **[Grid Connection Points](https://github.com/cobleg/ElectricityGridDemandSi
   - Inactive (or de-energised)
   - Abolished
 - Off-grid
+  - Greenfield (or new)
+  - Active (or energised)
+  - Inactive (or de-energised)
+  - Abolished

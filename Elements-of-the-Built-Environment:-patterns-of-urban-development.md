@@ -3,5 +3,6 @@ Forecasting urban development requires an understanding of how urban planning is
 - Remove land that is not available for further consideration.
 - Apply urban planning principles to the land that is available to determine likely target urban density.
 - Apply rules that are based on economic theory to determine the sequence of development over time.
-   - Classify all established urban density patterns observed.
-   - Copy tiles of urban layouts from a sample of urban density patterns and apply to a new area belonging to the same class.
+   - Classify all observed or established urban density patterns.
+   - Classify all new areas that are available and not yet developed.
+   - Copy tiles of urban layouts from a sample of urban density patterns and apply to a new area belonging to the same class. This will deliver the long-run forecast of urban density.

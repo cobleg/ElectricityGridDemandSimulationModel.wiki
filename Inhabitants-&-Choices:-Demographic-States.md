@@ -3,7 +3,7 @@ Households are associated with the following discrete lifecycle states:
   - Shared Household (includes non-familial relationships between household members)
   - Single Person
 - Family
-  - Married Couple (with no children)
+  - Couple (with no children)
   - Young Family (couple with school-age offpsring)
   - Mature Family (couple with young adult offspring)
   - Empty Nesters (couple with the oldest member >50 years old & <65 years old without offspring)

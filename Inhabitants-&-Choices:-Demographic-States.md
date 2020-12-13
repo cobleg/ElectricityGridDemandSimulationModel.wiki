@@ -1,12 +1,12 @@
 Households are associated with the following discrete lifecycle states:
-- Non-familial Household
-  - Shared Household (includes non-familial relationships between household members)
+- Non-Familial Household
+  - Shared Household (includes non-familial relationships between household members, e.g. tenant cohabiting with the landlord)
   - Single Person
 - Familial Household
-  - Couple (with no children)
-  - Young Family (couple with school-age offpsring)
-  - Mature Family (couple with young adult offspring)
-  - Empty Nesters (couple with the oldest member >50 years old & <65 years old without offspring)
-  - Contented Elders (couple with the oldest member >= 65 years old without offspring)
+  - Couple (with no children residing in the home)
+  - Young Family (couple with school-age offspring residing in the home)
+  - Mature Family (couple with young adult offspring residing in the home)
+  - Empty Nesters (couple with the oldest member >50 years old & <65 years old without offspring residing in the home)
+  - Contented Elders (couple with the oldest member >= 65 years old without offspring residing in the home)
 
 The above Demographic States are associated with distinctly different electricity demand profiles.

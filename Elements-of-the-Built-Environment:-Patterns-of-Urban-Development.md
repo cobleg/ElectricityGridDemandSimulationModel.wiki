@@ -7,3 +7,9 @@ Forecasting urban development requires an understanding of how urban planning is
    - Classify all new areas that are available and not yet developed.
    - Copy tiles of urban layouts from a sample of urban density patterns and apply to a new area belonging to the same class. This will deliver the long-run forecast of urban density.
    - Establish time order of development of new areas according to given forecasts of population growth.
+
+# Land classification system
+##Developable/Developed
+Developable land has been determined to be available for urban development. Developed land has already been developed. Before a given future date, Developed land is Developable. Hence, it is important in modelling to keep track or when the Developed land was deemed to be developed.
+## Under Development
+Land that is Under Development is a special state in which a given land parcel is in transition between The Developable and Developed states.

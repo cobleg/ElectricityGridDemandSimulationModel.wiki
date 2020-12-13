@@ -6,3 +6,4 @@ Forecasting urban development requires an understanding of how urban planning is
    - Classify all observed or established urban density patterns.
    - Classify all new areas that are available and not yet developed.
    - Copy tiles of urban layouts from a sample of urban density patterns and apply to a new area belonging to the same class. This will deliver the long-run forecast of urban density.
+   - Establish time order of development of new areas according to given forecasts of population growth.

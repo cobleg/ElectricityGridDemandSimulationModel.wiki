@@ -2,7 +2,7 @@ Households are associated with the following discrete lifecycle states:
 - Non-familial Household
   - Shared Household (includes non-familial relationships between household members)
   - Single Person
-- Family
+- Familial Household
   - Couple (with no children)
   - Young Family (couple with school-age offpsring)
   - Mature Family (couple with young adult offspring)

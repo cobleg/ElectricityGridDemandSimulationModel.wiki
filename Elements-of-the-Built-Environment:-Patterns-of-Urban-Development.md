@@ -11,8 +11,12 @@ Forecasting urban development requires an understanding of how urban planning is
 # Land classification system
 ## Developable/Developed
 Developable land has been determined to be available for urban development. Developed land has already been developed. Before a given future date, Developed land is Developable. Hence, it is important in modelling to keep track or when the Developed land was deemed to be developed.
-## Under Development
-Land that is Under Development is a special state in which a given land parcel is in transition between the Developable and Developed states.
+## Developing
+Land that is under development (or subject to change) is a special state in which a given land parcel is in transition between the Developable and Developed states.
+# Analysis hierarchy
+- Probability of change (macro)
+- Density of change (meso)
+- Intensity of change (micro)
 
 # References
 [Jianquan Cheng (2003), Modelling Spatial & Temporal Urban Growth; ISBN 90-6164-212-4  ](https://webapps.itc.utwente.nl/librarywww/Papers_2003/phd_theses/cheng_jianquan.pdf)

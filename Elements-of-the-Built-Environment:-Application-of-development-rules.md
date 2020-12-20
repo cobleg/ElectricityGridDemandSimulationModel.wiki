@@ -4,3 +4,5 @@ Thus, a sequence of rules generates a binary string. For example, given three ru
 
 # References
 [Amir Hosein Fathy Navid and Amir Bagheri Aghababa (2013), Cellular learning automata and its applications](https://www.intechopen.com/books/emerging-applications-of-cellular-automata/cellular-learning-automata-and-its-applications)
+
+[Johan Lahti (March 2008). Modelling urban Growth Using Cellular Automata: A case study of Sydney, Australia](https://webapps.itc.utwente.nl/librarywww/papers_2008/msc/gem/lahti.pdf)

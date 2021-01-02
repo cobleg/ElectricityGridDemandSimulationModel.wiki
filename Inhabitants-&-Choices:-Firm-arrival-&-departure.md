@@ -20,11 +20,11 @@ Since these states are not directly observable, there is a probability of being 
 
  Where the LBCA is defined as:
 
-<img src="https://render.githubusercontent.com/render/math?math=\frac{\sum_{t=1}^{T}{\frac{p_t \times Q_t}{(1 %2B r)^t}}}{\sum_{t=1}^{T}{\frac{C_t}{(1 %2B r)^t}}}">
+<img src="https://render.githubusercontent.com/render/math?math=\frac{\sum_{t=0}^{T}{\frac{p_t \times Q_t}{(1 %2B r)^t}}}{\sum_{t=0}^{T}{\frac{C_t}{(1 %2B r)^t}}}">
 
 where:
 
-<img src="https://render.githubusercontent.com/render/math?math=t={1,2,3, ..., T}"> denotes a time index
+<img src="https://render.githubusercontent.com/render/math?math=t={0,1,2,3, ..., T}"> denotes a time index
 
 <img src="https://render.githubusercontent.com/render/math?math=p_t"> denotes the price of firm output at time *t*
 

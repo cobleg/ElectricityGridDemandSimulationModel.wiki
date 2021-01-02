@@ -20,4 +20,4 @@ Since these states are not directly observable, there is a probability of being 
 
  Where the LBCA is defined as:
 
-<img src="https://render.githubusercontent.com/render/math?math=\Sum_{t=1}^{T}{\frac{Q_t}{(1 + r)^t}}">
+<img src="https://render.githubusercontent.com/render/math?math=\sum_{t=1}^{T}{\frac{Q_t}{(1 + r)^t}}">

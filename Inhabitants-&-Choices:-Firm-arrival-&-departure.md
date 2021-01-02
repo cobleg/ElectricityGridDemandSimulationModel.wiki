@@ -18,4 +18,6 @@ Since these states are not directly observable, there is a probability of being 
     
 <img src="https://render.githubusercontent.com/render/math?math=\frac{P(State_1)}{P(State_2)} \times LBCA > 1">
 
- 
+ Where the LBCA is defined as:
+
+<img src="https://render.githubusercontent.com/render/math?math= \Sum_{t=1}^{T}{\frac{Q_t}{(1+r)^t}}">

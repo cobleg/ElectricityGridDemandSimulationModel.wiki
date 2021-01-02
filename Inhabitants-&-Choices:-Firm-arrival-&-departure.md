@@ -23,5 +23,13 @@ Since these states are not directly observable, there is a probability of being 
 <img src="https://render.githubusercontent.com/render/math?math=\frac{\sum_{t=1}^{T}{\frac{p_t \times Q_t}{(1 %2B r)^t}}}{\sum_{t=1}^{T}{\frac{C_t}{(1 %2B r)^t}}}">
 
 where:
-<img src="https://render.githubusercontent.com/render/math?math=t={1,2,3, ..., T}">
 
+<img src="https://render.githubusercontent.com/render/math?math=t={1,2,3, ..., T}"> denotes a time index
+
+<img src="https://render.githubusercontent.com/render/math?math=p_t"> denotes the price of firm output at time t
+
+<img src="https://render.githubusercontent.com/render/math?math=Q_t"> denotes the quantity of firm output at time t
+
+<img src="https://render.githubusercontent.com/render/math?math=r"> denotes the discount rate
+
+<img src="https://render.githubusercontent.com/render/math?math=C_t"> denotes the firm's cost at time t

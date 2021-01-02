@@ -24,7 +24,7 @@ Since these states are not directly observable, there is a probability of being 
 
 where:
 
-<img src="https://render.githubusercontent.com/render/math?math=Prob()"> denotes the probability
+<img src="https://render.githubusercontent.com/render/math?math=Prob()"> denotes the probability of a given State
 
 <img src="https://render.githubusercontent.com/render/math?math=t={0,1,2,3, ..., T}"> denotes a time index
 

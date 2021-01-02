@@ -10,13 +10,15 @@ The second part makes sense when considering a specific geographic area. Firms c
 
 The decision to relocate would be based on a forward-looking benefit-cost analysis. This can be represented by the ratio of Levelised Benefits to Costs (LBCA). The decision to relocate would also be based on a threshold of the LBCA ratio.
 
+The threshold allows for uncertainty with respect to a change in state. For example, an exogenous increase in demand for a firm's output would indicate the possibility of change in demand state. The degree of certainty about observing a state change may be low. In other words, uncertainty about how long the high demand state might last might be high. Hence, the threshold would a function of observed volatility of demand.
+
 The threshold would be related to the relative certainty of being in one state over other mutually exclusive states. For example, there may be two states for a firm's output:
 1. High Demand
 2. Low Demand.
 
 Since these states are not directly observable, there is a probability of being in either state. Therefore, the threshold that determines the relocation decision would be the expected LBCA ratio, where expectations are defined by the Odds Ratio. Hence, a firm relocates if:
     
-<img src="https://render.githubusercontent.com/render/math?math=\frac{Prob(State_1)}{Prob(State_2)} \times LBCA > 1">
+<img src="https://render.githubusercontent.com/render/math?math= LBCA > 1 + \frac{Prob(State_1)}{Prob(State_2)} ">
 
  where the LBCA is defined as:
 

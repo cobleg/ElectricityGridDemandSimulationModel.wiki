@@ -32,4 +32,4 @@ where:
 
 <img src="https://render.githubusercontent.com/render/math?math=r"> denotes the discount rate
 
-<img src="https://render.githubusercontent.com/render/math?math=C_t"> denotes the firm's cost at time t
+<img src="https://render.githubusercontent.com/render/math?math=C_t"> denotes the firm's cost at time *t*

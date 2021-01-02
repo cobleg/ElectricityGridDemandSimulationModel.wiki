@@ -16,13 +16,15 @@ The threshold would be related to the relative certainty of being in one state o
 
 Since these states are not directly observable, there is a probability of being in either state. Therefore, the threshold that determines the relocation decision would be the expected LBCA ratio, where expectations are defined by the Odds Ratio. Hence, a firm relocates if:
     
-<img src="https://render.githubusercontent.com/render/math?math=\frac{P(State_1)}{P(State_2)} \times LBCA > 1">
+<img src="https://render.githubusercontent.com/render/math?math=\frac{Prob(State_1)}{Prob(State_2)} \times LBCA > 1">
 
- Where the LBCA is defined as:
+ where the LBCA is defined as:
 
 <img src="https://render.githubusercontent.com/render/math?math=\frac{\sum_{t=0}^{T}{\frac{p_t \times Q_t}{(1 %2B r)^t}}}{\sum_{t=0}^{T}{\frac{C_t}{(1 %2B r)^t}}}">
 
 where:
+
+<img src="https://render.githubusercontent.com/render/math?math=Prob()"> denotes the probability
 
 <img src="https://render.githubusercontent.com/render/math?math=t={0,1,2,3, ..., T}"> denotes a time index
 

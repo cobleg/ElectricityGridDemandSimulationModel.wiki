@@ -18,7 +18,7 @@ The threshold would be related to the relative certainty of being in one state o
 
 Since these states are not directly observable, there is a probability of being in either state. Therefore, the threshold that determines the relocation decision would be the expected LBCA ratio, where expectations are defined by the Odds Ratio. Hence, a firm relocates if:
     
-<img src="https://render.githubusercontent.com/render/math?math=LBCA>1 %2B \frac{Prob(State_High)}{Prob(State_Low)}">
+<img src="https://render.githubusercontent.com/render/math?math=LBCA>1 %2B \frac{Prob(State_L)}{Prob(State_H)}">
 
  where the LBCA is defined as:
 
@@ -38,4 +38,4 @@ and:
 
 <img src="https://render.githubusercontent.com/render/math?math=C_t"> denotes the firm's cost at time *t*
 
-A high odds ratio (e.g. 2) in favour of a high demand state
+A low odds ratio (e.g. 0.5) suggests a greater likelihood of a high demand state. This, in turn, implies a *LBCA* threshold of 1.5. By contrast, a high odds ratio (e.g. 2) suggests a greater likelihood of a low demand state and sets a threshold requirement of 3.

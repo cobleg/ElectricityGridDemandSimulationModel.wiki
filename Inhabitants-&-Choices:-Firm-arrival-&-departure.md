@@ -26,9 +26,9 @@ where:
 
 <img src="https://render.githubusercontent.com/render/math?math=t={1,2,3, ..., T}"> denotes a time index
 
-<img src="https://render.githubusercontent.com/render/math?math=p_t"> denotes the price of firm output at time t
+<img src="https://render.githubusercontent.com/render/math?math=p_t"> denotes the price of firm output at time *t*
 
-<img src="https://render.githubusercontent.com/render/math?math=Q_t"> denotes the quantity of firm output at time t
+<img src="https://render.githubusercontent.com/render/math?math=Q_t"> denotes the quantity of firm output at time *t*
 
 <img src="https://render.githubusercontent.com/render/math?math=r"> denotes the discount rate
 

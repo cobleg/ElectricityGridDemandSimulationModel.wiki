@@ -39,3 +39,10 @@ and:
 <img src="https://render.githubusercontent.com/render/math?math=C_t"> denotes the firm's cost at time *t*
 
 A low odds ratio (e.g. 0.5) suggests a greater likelihood of a high demand state. This, in turn, implies a *LBCA* threshold of 1.5. By contrast, a high odds ratio (e.g. 2) suggests a greater likelihood of a low demand state and sets a threshold requirement of 3.
+
+# Arrive versus depart
+Firm arrival requires a net increase in benefit compared to the reference case of not moving. This can come from a decrease in expenditure (the denominator in the LBCA), an increase in local demand (e.g. being eligible for a local government contract), which is the numerator of the LBCA or some combination. 
+
+Firm departure could occur if the LBCA of moving away (or ceasing to produce) exceeds the threshold.
+
+Therefore, there is a degree of 'stickiness' or 'inertia' with respect to the reference case. That is, the movement of firms is related to the relatively rare occurrence of a large change between the reference case and the alternative scenario.
